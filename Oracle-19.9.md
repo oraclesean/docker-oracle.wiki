@@ -42,3 +42,8 @@ docker run -d --name o199 -e PDB_COUNT=0 <IMAGE_NAME>
 ```
 docker run -d --name o199 -e ORACLE_SID=o199 -e PDB_LIST="TEST,DEV,QA" <IMAGE_NAME>
 ```
+
+### Create a Standard Edition Database
+```
+docker run -d --name o199 -e ORACLE_EDITION=SE <IMAGE_NAME>
+```
