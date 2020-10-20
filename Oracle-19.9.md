@@ -1,4 +1,4 @@
-# Run the Oracle 19.9 Database in Docker
+# Run an Oracle 19.9 Database in Docker
 
 ## Stage Assets
 
