@@ -2,7 +2,7 @@
 
 ## Stage Assets
 
-### Clone the repo
+### Clone the Repo
 ```
 git clone https://github.com/oraclesean/docker-oracle
 ```
